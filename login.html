@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - KLE Commerce</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f5f5f5;
+        color: #24323d;
+        min-height: 100vh;
+      }
+      .container {
+        max-width: 420px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 32px;
+      }
+      nav a {
+        margin-left: 16px;
+        color: #1f7a4f;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      h1 {
+        margin: 0;
+        font-size: 2rem;
+      }
+      .form-card {
+        background: white;
+        border: 1px solid #e0e0e0;
+        padding: 24px;
+      }
+      label {
+        display: block;
+        margin: 14px 0 6px;
+        font-weight: 700;
+      }
+      input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        outline: none;
+      }
+      .submit {
+        margin-top: 20px;
+        display: inline-block;
+        padding: 12px 20px;
+        background: #1f7a4f;
+        color: white;
+        text-decoration: none;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1>Login</h1>
+          <p>Access your account to complete purchases and view your cart.</p>
+        </div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="register.html">Register</a>
+        </nav>
+      </header>
+      <div class="form-card">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com" />
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter your password" />
+        <a class="submit" href="buy.html">Login</a>
+      </div>
+    </div>
+  </body>
+</html>
